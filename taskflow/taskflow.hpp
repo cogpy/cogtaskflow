@@ -33,6 +33,11 @@
 */
 
 /**
+@dir taskflow/cognitive
+@brief taskflow cognitive computing include dir
+*/
+
+/**
 @file taskflow/taskflow.hpp
 @brief main taskflow include file
 */
